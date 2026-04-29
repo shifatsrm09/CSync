@@ -7,7 +7,7 @@ let messageQueue = [];
 let sessionLoaded = false;
 let heartbeatTimer = null;
 
-// Reconnection state
+// Reconnection state variables
 let reconnectAttempts = 0;
 let reconnectTimer = null;
 
